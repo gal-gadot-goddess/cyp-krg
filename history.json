@@ -827,5 +827,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "VIZ_15_Merkle_Tree.html",
+    "title": "🧩 Merkle Tree: One Hash to Guard Every Transaction",
+    "video": "VIZ_15_Merkle_Tree.mp4",
+    "timestamp": "2026-11-28T17:16:31Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"ARjF875rhf1CZZFFPi_-LXy\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "CryptoKregg",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
