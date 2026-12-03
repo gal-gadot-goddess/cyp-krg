@@ -919,5 +919,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "VIZ 39 · Cosmos IBC Cross-Chain Messaging_ Light Client Proof Verification and Untrusted Relayers (Twin Planets Explaine.html",
+    "title": "🪐 IBC Without a Bridge: Light Clients Proof the Message",
+    "video": "VIZ 39 · Cosmos IBC Cross-Chain Messaging_ Light Client Proof Verification and Untrusted Relayers (Twin Planets Explaine.mp4",
+    "timestamp": "2026-12-03T10:49:45Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"ARDaPpMFJFWhiu-bv07P3Rg\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "CryptoKregg",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
