@@ -988,5 +988,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "VIZ_10_Ethereum_L1_vs_Rollup_L2.html",
+    "title": "🧠 Ethereum L1 vs Rollup L2: Why Fees Collapse",
+    "video": "VIZ_10_Ethereum_L1_vs_Rollup_L2.mp4",
+    "timestamp": "2026-12-06T17:33:14Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"A6FxG56h87pFiC5mH3JhGC9\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "CryptoKregg",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
