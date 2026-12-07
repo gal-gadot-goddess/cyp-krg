@@ -1011,5 +1011,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "viz41-defi-stablecoin-cdp-vault-collateral-ratio-gauge-liquidation-and-dutch-auction-speedometer-explainer-reel.html",
+    "title": "⚠️ CDP Vaults: Collateral Ratio → Liquidation + Dutch Speed",
+    "video": "viz41-defi-stablecoin-cdp-vault-collateral-ratio-gauge-liquidation-and-dutch-auction-speedometer-explainer-reel.mp4",
+    "timestamp": "2026-12-07T22:36:48Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"A3Yhpprcp-mNogHB54T6MqM\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "CryptoKregg",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
