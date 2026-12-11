@@ -1080,5 +1080,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "VIZ_12_Life_of_a_Bitcoin_Transaction.html",
+    "title": "⛓️ Bitcoin Tx: What Really Happens After You Click Send?",
+    "video": "VIZ_12_Life_of_a_Bitcoin_Transaction.mp4",
+    "timestamp": "2026-12-11T02:10:38Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"A1Kz54a9Y9XxvwwQAhiBcvr\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "CryptoKregg",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
