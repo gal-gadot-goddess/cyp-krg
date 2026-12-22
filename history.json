@@ -1356,5 +1356,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "VIZ 32 · Ethereum Data Availability Sampling with Erasure Coding and Blobs (Laser Matrix Explainer Reel).html",
+    "title": "🧊 Ethereum DA Sampling: Trust the Block w/ Blobs ⚡",
+    "video": "VIZ 32 · Ethereum Data Availability Sampling with Erasure Coding and Blobs (Laser Matrix Explainer Reel).mp4",
+    "timestamp": "2026-12-22T16:44:26Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"AnH_tn5YzfHlHyTb1VdG3P_\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "CryptoKregg",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
