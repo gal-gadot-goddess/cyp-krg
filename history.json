@@ -1494,5 +1494,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "VIZ 44 · Crypto Hardware Wallet_ Offline Transaction Signing, Secure Element and Malware Blocked (Realistic 3D Device Ex.html",
+    "title": "🛡️ How Hardware Wallets Block Malware (Offline Signing)",
+    "video": "VIZ 44 · Crypto Hardware Wallet_ Offline Transaction Signing, Secure Element and Malware Blocked (Realistic 3D Device Ex.mp4",
+    "timestamp": "2026-12-28T19:34:47Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"ADCcNguGznyUPJey1_cHwVQ\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "CryptoKregg",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
