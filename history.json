@@ -1609,5 +1609,28 @@
         "platform": "threads"
       }
     }
+  },
+  {
+    "file": "VIZ 40 · Crypto Token Vesting Schedule_ Unlock Cliff, Sell Pressure and Circulating Supply (Melting Ice Explainer Reel).html",
+    "title": "⏳ Unlock Cliff Meltdown: Why “Locked” Tokens Dump 🚨",
+    "video": "VIZ 40 · Crypto Token Vesting Schedule_ Unlock Cliff, Sell Pressure and Circulating Supply (Melting Ice Explainer Reel).mp4",
+    "timestamp": "2027-01-02T15:56:06Z",
+    "publish": {
+      "instagram": {
+        "status": "failed",
+        "platform": "instagram",
+        "error": "Container creation failed with URL: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":460,\"fbtrace_id\":\"AakEizERSVW957ZR5EOOQEc\"}}"
+      },
+      "facebook": {
+        "status": "failed",
+        "page": "CryptoKregg",
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "threads": {
+        "status": "skipped",
+        "reason": "Missing credentials",
+        "platform": "threads"
+      }
+    }
   }
 ]
